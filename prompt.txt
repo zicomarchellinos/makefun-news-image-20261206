@@ -1,0 +1,5 @@
+Sum up the world's news of Sunday, 6 December 2026 in one image: a newspaper front page.
+
+Fetch the day's real headlines from Google News and Al Jazeera RSS at build time, pick about twelve stories across regions and beats (the Strait of Hormuz tanker fires and the downed U.S. F-16 lead, then the Fort Hood execution, the Pakistan mine attack, the new White House press secretary, Bitcoin below $41,000, the Azores floods, the MI6 chief's warning, the Mangione sentencing request, the Bethlehem Christmas tree, the Man United bus protest, the Russian nuclear-site blast, and Amazon's frontier AI model), and render them as "THE SUNDAY GLOBE" — masthead, the date line SUNDAY, 6 DECEMBER 2026, lead story, two columns, short items, and a sources footer — as a 1024x1024 PNG under 1 MiB.
+
+The program runs with no network, so bake the fetched headlines into headlines.json and the rendered page into entry.png; main.ts copies entry.png to the output directory and must write the same bytes on every run. Only real stories from the feeds, nothing invented; a headline longer than its box is cut with an ellipsis, never allowed to overflow.

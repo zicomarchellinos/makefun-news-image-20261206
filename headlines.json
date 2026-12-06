@@ -1,0 +1,119 @@
+{
+  "date_line": "SUNDAY, 6 DECEMBER 2026",
+  "paper": "THE SUNDAY GLOBE",
+  "fetched_at": "2026-12-06T00:56:29.439334+00:00",
+  "stories": [
+    {
+      "slot": "lead",
+      "kicker": "THE WAR IN THE GULF",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T23:34:18+00:00",
+      "deck": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "related": [
+        "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+        "US F-16 pilot in good condition after fighter downed near Iran, US military says"
+      ]
+    },
+    {
+      "slot": "us",
+      "kicker": "UNITED STATES",
+      "title": "U.S. military executes Fort Hood shooter by firing squad",
+      "source": "Axios",
+      "published": "2026-12-05T20:55:47+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmRGa05pNHloZTM5YVRLSGhody0wMmhUblhQTkw2UnV6OWpYalJRYUcxQy0xSl9rN1R0M0dmUk01bHI0UkJYYmFtR1RfdUo2c3lUQXBMdDk4STFMcDAwa3RTOE54YUlEeTlqazdpaFJzRVNKNkl5cmRMR1VheHYzdVJmWQ?oc=5"
+    },
+    {
+      "slot": "pakistan",
+      "kicker": "PAKISTAN",
+      "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
+      "source": "AP News",
+      "published": "2026-12-05T23:48:00+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
+    },
+    {
+      "slot": "whitehouse",
+      "kicker": "WASHINGTON",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "source": "NPR",
+      "published": "2026-12-05T22:01:00+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSU41aXF5MDVqb1F2bUp6dDFjdWZYQXU4cVRvRjFZa0RfUF83M1RBbFBDUS1CcnJuSnZGNFBHc25jMkdBRUJlRnBWVktQandsa0xpdV85WEpxSTJ5Q19XNkJHTkVBT1NlYmhlTUZaWVY2cFA4a29COEt6dWJUZHQ2VDFJSnhQUTBQVUZz?oc=5"
+    },
+    {
+      "slot": "markets",
+      "kicker": "MARKETS",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "source": "CNBC",
+      "published": "2026-12-05T15:23:35+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5"
+    },
+    {
+      "slot": "climate",
+      "kicker": "EUROPE",
+      "title": "Cars swept away as floods devastate Portugal’s Azores",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T00:21:19+00:00",
+      "deck": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+    },
+    {
+      "slot": "uk",
+      "kicker": "LONDON",
+      "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
+      "source": "Fox News",
+      "published": "2026-12-05T19:53:09+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM2VmZDA0SUNmWU1EZjZ4MVF5eS1GMnBNNjdfaXozODVTcVRRNUlpOFpnWnkwLUxyWTJmbkxMajRWR0wxeHBOX1RiaEZNQjRibllnd1FvYUlYLWkwVmR2YVlUYzBVYXcwVTNSUXNvdlF5cEc3MGVvcVZNcmdBRnlFelJEZTFqbC1zR0RfMXpCNkdidlhyUVZtTVpWSjVnNlh4OENzNGZVSzlOVUdVU3djU2xrN3rSAboBQVVfeXFMUFBiamE2WFFpRXZLN1N3cGNoSXhjVkxHODVJanNxSDBuVGRjbzV3R3RQS3VjQVFvclBNTXpJTGJwQ1JadnFGRVZ0WFppTnMxeEJpOUtNdmUxSzk0Q3ZiZ3hoeGlHbFRxZUpEMzI3MnNkR3NrNTFoaEpRWDZ1cXJpTW51amcwQ2VlTVR6TWt5cnpleEd0UHdzTFY2RkRtbmt4WWVBNjRqcV9PNlA1am9VelJlem1qR2h5ZjNn?oc=5"
+    },
+    {
+      "slot": "courts",
+      "kicker": "THE COURTS",
+      "title": "Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing",
+      "source": "The New York Times",
+      "published": "2026-12-05T20:23:11+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYnNZZDgzLS1Mc2tVVUx2VkxqWGhfQTlEUk42bmV5b2FTZVdMZDZlWE83S0xIMTlQdldKdWdueWFXbmpsTnNZVURVdkZrVFhxeXdQM2I3Zy1GSVVUeVVoYnRrdktaUVRJS013dXZJWTJQX3dkbFd1U21DMEs2S2k0SnlOeC0taEpLSjhCdFdodnFieFlTbmcyYTliS19ZMkp5bnFN?oc=5"
+    },
+    {
+      "slot": "mideast2",
+      "kicker": "THE HOLY LAND",
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T23:39:45+00:00",
+      "deck": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss"
+    },
+    {
+      "slot": "sport",
+      "kicker": "SPORT",
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T20:52:02+00:00",
+      "deck": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
+    },
+    {
+      "slot": "russia",
+      "kicker": "MOSCOW",
+      "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+      "source": "NBC News",
+      "published": "2026-12-05T15:27:59+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5"
+    },
+    {
+      "slot": "tech",
+      "kicker": "TECHNOLOGY",
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "source": "The Motley Fool",
+      "published": "2026-12-05T23:20:01+00:00",
+      "deck": "",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5"
+    }
+  ]
+}
